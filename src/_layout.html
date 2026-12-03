@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0e0f">
+<title>{{TITLE}}</title>
+<meta name="description" content="Focused digital products and digital solutions. Ponderis: Decision Journal for iPhone. Privacy Policy, Terms of Use and Support.">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="{{PAGECLASS}}">
+<header class="top">
+<a class="brand" href="/">{{BRAND}}</a>
+<nav aria-label="Main">
+<details class="dd" id="apps"><summary>Apps</summary>
+<div class="menu">
+<a href="/ponderis/">Ponderis<small>Decision Journal for iPhone</small></a>
+</div></details>
+<a class="opt" href="/privacy/">Privacy</a><a class="opt" href="/terms/">Terms</a><a href="/support/">Support</a>
+</nav>
+</header>
+{{BODY}}
+<footer class="foot">
+<p class="legal-links"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/support/">Support</a><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+<p>&copy; {{LEGAL_NAME}}, individual entrepreneur (FOP). {{ADDRESS}}</p>
+</footer>
+<script>
+(function(){var d=document.getElementById("apps");if(!d)return;
+var hover=window.matchMedia("(hover:hover)").matches,t;
+if(hover){d.addEventListener("mouseenter",function(){clearTimeout(t);d.open=true});d.addEventListener("mouseleave",function(){t=setTimeout(function(){d.open=false},180)})}
+document.addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")d.open=false});})();
+</script>
+</body>
+</html>
